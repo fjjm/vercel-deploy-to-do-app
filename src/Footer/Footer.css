@@ -1,0 +1,29 @@
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  margin-top: 2rem;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #ddd;
+  background-color: transparent;
+  border-top: 1px solid #444;
+}
+
+.footer .dev-name {
+  font-weight: bold;
+  color: #fff; /* resalta tu nombre */
+}
+
+.footer .links a {
+  color: #61dafb; /* azul estilo React */
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+.footer .links a:hover {
+  transform: 0.5s;
+  text-decoration: underline;
+}

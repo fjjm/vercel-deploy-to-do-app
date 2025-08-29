@@ -1,0 +1,92 @@
+.timer-container {
+  width: 600px;
+  margin: 20px auto;
+  background-color: #ebebeb;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #ebebeb;
+}
+
+.pomo-title {
+  color: #062038;
+  font-weight: 700;
+  text-align: center;
+}
+
+.app-time-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.time {
+  margin-top: 10px;
+  display: block;
+  color: #062038;
+  font-size: 75px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.focus-container {
+  display: block;
+  width: 105px;
+  text-align: center;
+  padding: 5px 5px;
+  border: 1px solid #062038;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  background-color: #062038;
+}
+
+.sessions-completed {
+  color: #062038;
+  font-weight: 700;
+}
+
+.control-btns {
+  display: flex;
+  gap: 15px;
+}
+
+.start {
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  background-color: #062038;
+  padding: 10px;
+  width: 100px;
+  border-radius: 6px;
+  border: 1px solid #062038;
+}
+
+.start:hover {
+  transition: 0.5s;
+  background-color: #11599c;
+  border: 1px solid #11599c;
+  cursor: pointer;
+}
+
+.restart {
+  font-size: 16px;
+  font-weight: 700;
+  color: #062038;
+  background-color: #fff;
+  padding: 10px;
+  width: 100px;
+  border-radius: 6px;
+  border: 1px solid #062038;
+}
+
+.restart:hover {
+  transition: 0.5s;
+  color: #11599c;
+  border: 1px solid #11599c;
+}
+
+.break-mode .time {
+  color: #d9534f; /* rojo */
+}
